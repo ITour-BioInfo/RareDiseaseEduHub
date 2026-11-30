@@ -1,0 +1,54 @@
+# Catalogue monitor report
+
+- Run time: 2026-11-30T15:39:50.336Z
+- Mode: morning
+- Official sources checked: 101
+- Successful checks: 81
+- Failed checks: 20
+- Raw links passing listing-page extraction: 278
+- New links after URL, title and provider deduplication: 71
+- Candidates verified on their official detail page: 26
+- Candidates rejected by page-level checks: 21
+- Duplicate links or records suppressed: 237
+- Unchanged previously seen candidates suppressed: 3
+- Candidate detail-page fetch failures: 0
+- Candidates queued for a later validation batch: 21
+- Sources deferred by failure backoff: 4
+- Volatile content-hash-only changes suppressed: 0
+- Detected source changes or verified new candidates: 14
+- Review proposals: 14
+- Pull-request safety gate: open
+- Source conflicts: 0
+- Tests required before pull request: validation, translations, unit, crawler fixtures, build, browser and accessibility
+
+## Warnings
+
+- Ahmedabad workshop organizers (listed by EBMG): fetch failed; no candidate created.
+- ESHG course programme / Portuguese organizers: fetch failed; no candidate created.
+- EUPATI: HTTP 403 for https://learning.eupati.eu/admin/tool/custompage/view.php?id=3; no candidate created.
+- European Board of Medical Genetics (EBMG): fetch failed; no candidate created.
+- European Board of Medical Genetics (EBMG): fetch failed; no candidate created.
+- European Cytogeneticists Association (ECA): fetch failed; no candidate created.
+- European Cytogeneticists Association / Goldrain Course (listed by ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- Gen-Equip / primary-care genetics education: fetch failed; no candidate created.
+- ISBER / ASCP Board of Certification: HTTP 403 for https://www.isber.org/page/qualification; no candidate created.
+- ISBER / Canadian Tissue Repository Network: HTTP 403 for https://www.isber.org/page/EssentialsBiobanking; no candidate created.
+- International Society for Biological and Environmental Repositories (ISBER): HTTP 403 for https://www.isber.org/page/Biobanking101201; no candidate created.
+- Provider linked from EBMG ErCLG examples page: fetch failed; no candidate created.
+- Skipped link mining on 57 individual course or archive pages.
+- Queued 21 deduplicated links beyond this run's 50-page validation batch.
+- Consolidated 12 overlapping verified pages into canonical review candidates.
+- Candidate filter: 12 rejected for announcement or supporting page rather than a course page.
+- Candidate filter: 6 rejected for no rare-disease or clinical-genetics relevance.
+- Candidate filter: 3 rejected for no course or learning evidence.
+- Candidate filter: 2 rejected for navigation, quiz or download URL.
+- Candidate filter: 2 rejected for login or missing page.
+- Candidate filter: 2 rejected for provider homepage rather than a course page.
