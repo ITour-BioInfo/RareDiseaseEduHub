@@ -1,0 +1,352 @@
+[
+  {
+    "proposal_id": "discovery-2557cddda7481d97",
+    "record_id": "new-3rd-erdera-training-for-young-advocates-for-rare-disease-2557cddd",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://erdera.org/event/3rd-erdera-training-for-young-advocates-for-rare-diseases",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "3rd ERDERA Training for Young Advocates for Rare Diseases",
+        "evidence": "Title verified on the official ERDERA page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://erdera.org/event/3rd-erdera-training-for-young-advocates-for-rare-diseases",
+        "evidence": "Education link found at https://erdera.org/training-and-education/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-d71a85098c7e49cd",
+    "record_id": "new-neuro-erns-joint-conference-2027-shaping-the-future-of-r-d71a8509",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://www.ern-rnd.eu/neuro-erns-joint-conference-2027-shaping-the-future-of-rare-neurological-diseases",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Neuro-ERNs Joint Conference 2027 – Shaping the Future of Rare Neurological Diseases",
+        "evidence": "Title verified on the official ERN-RND / EURO-NMD page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://www.ern-rnd.eu/neuro-erns-joint-conference-2027-shaping-the-future-of-rare-neurological-diseases",
+        "evidence": "Education link found at https://www.ern-rnd.eu/events/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-253b71313ca2f94b",
+    "record_id": "new-building-better-evidence-how-high-quality-data-advances--253b7131",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://learn.rarediseases.org/courses/building-better-evidence",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Building Better Evidence: How High-Quality Data Advances Rare Disease Research",
+        "evidence": "Title verified on the official NORD / FDA CDER / Critical Path Institute page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://learn.rarediseases.org/courses/building-better-evidence",
+        "evidence": "Education link found at https://learn.rarediseases.org/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-bdb77b8cc528e51d",
+    "record_id": "new-eurordis-rare-disease-europe-bdb77b8c",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://openacademy.eurordis.org/courses/ethics-in-clinical-trials",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Eurordis - Rare Disease Europe",
+        "evidence": "Title verified on the official EURORDIS Rare Diseases Europe page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://openacademy.eurordis.org/courses/ethics-in-clinical-trials",
+        "evidence": "Education link found at https://openacademy.eurordis.org/all-courses/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-04a7c2f240ac6303",
+    "record_id": "new-ern-rnd-spring-school-next-generation-sequencing-diagnos-04a7c2f2",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://www.ern-rnd.eu/ern-rnd-spring-school-next-generation-sequencing-diagnostics-for-rare-neurological-diseases",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "ERN-RND Spring School: Next Generation Sequencing Diagnostics for Rare Neurological Diseases",
+        "evidence": "Title verified on the official ERN-RND / EURO-NMD page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://www.ern-rnd.eu/ern-rnd-spring-school-next-generation-sequencing-diagnostics-for-rare-neurological-diseases",
+        "evidence": "Education link found at https://www.ern-rnd.eu/events/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-c35c9940753dff2a",
+    "record_id": "new-module-ataxia-hsps-c35c9940",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://www.ern-rnd.eu/module-ataxia-hsp",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Module: Ataxia/HSPs",
+        "evidence": "Title verified on the official ERN-RND / eanCampus page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://www.ern-rnd.eu/module-ataxia-hsp",
+        "evidence": "Education link found at https://www.ern-rnd.eu/education-training/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-885d4658da8c6c6e",
+    "record_id": "new-scientific-symposium-registries-for-rnd-885d4658",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://www.ern-rnd.eu/scientific-symposium-resgistries-for-rnd",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Scientific Symposium “Registries for RND”",
+        "evidence": "Title verified on the official ERN-RND / EURO-NMD page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://www.ern-rnd.eu/scientific-symposium-resgistries-for-rnd",
+        "evidence": "Education link found at https://www.ern-rnd.eu/events/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-cd2ee8122c6f8b34",
+    "record_id": "new-diagnostic-research-workstream-webinar-series-session-3--cd2ee812",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://erdera.org/event/diagnostic-research-workstream-webinar-series-session-3-the-data-reanalysis-approach",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Diagnostic Research Workstream Webinar Series – Session 3: The Data Reanalysis Approach",
+        "evidence": "Title verified on the official ERDERA page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://erdera.org/event/diagnostic-research-workstream-webinar-series-session-3-the-data-reanalysis-approach",
+        "evidence": "Education link found at https://erdera.org/training-and-education/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-ae515f6560d8f498",
+    "record_id": "new-diagnostic-research-workstream-webinar-series-session-4--ae515f65",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://erdera.org/event/diagnostic-research-workstream-webinar-series-session-4-long-read-genome-sequencing-and-optical-genome-mapping",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Diagnostic Research Workstream Webinar Series – Session 4: Long-read genome sequencing and optical genome mapping",
+        "evidence": "Title verified on the official ERDERA page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://erdera.org/event/diagnostic-research-workstream-webinar-series-session-4-long-read-genome-sequencing-and-optical-genome-mapping",
+        "evidence": "Education link found at https://erdera.org/training-and-education/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-505e831074f21927",
+    "record_id": "new-ethics-artificial-intelligence-in-scientific-research-we-505e8310",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://erdera.org/event/ethics-artificial-intelligence-in-scientific-research",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Ethics & Artificial Intelligence in Scientific Research Webinar: Secure your spot!",
+        "evidence": "Title verified on the official ERDERA page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://erdera.org/event/ethics-artificial-intelligence-in-scientific-research",
+        "evidence": "Education link found at https://erdera.org/training-and-education/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-a29c8aab93a07555",
+    "record_id": "new-alumni-programme-a29c8aab",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://vascern.eu/training-and-education/vascern-summer-school-2/vascern-summer-school-alumni-community",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Alumni Programme",
+        "evidence": "Title verified on the official VASCERN page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://vascern.eu/training-and-education/vascern-summer-school-2/vascern-summer-school-alumni-community",
+        "evidence": "Education link found at https://vascern.eu/training-and-education/ and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-56d817659da67394",
+    "record_id": "new-ai-powered-genetic-research-through-marrvel-mcp-56d81765",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://learning.ashg.org/products/ai-powered-genetic-research-through-marrvel-mcp",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "AI-Powered Genetic Research Through MARRVEL-MCP",
+        "evidence": "Title verified on the official American Society of Human Genetics (ASHG) page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://learning.ashg.org/products/ai-powered-genetic-research-through-marrvel-mcp",
+        "evidence": "Education link found at https://learning.ashg.org/catalog?page=62&widget_products_id=23109 and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-4081c3bc997037f1",
+    "record_id": "new-integrating-multi-omics-to-advance-genetics-and-genomic--4081c3bc",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://learning.ashg.org/products/integrating-multi-omics-to-advance-genetics-and-genomic-medicine",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "Integrating Multi-Omics to Advance Genetics and Genomic Medicine",
+        "evidence": "Title verified on the official American Society of Human Genetics (ASHG) page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://learning.ashg.org/products/integrating-multi-omics-to-advance-genetics-and-genomic-medicine",
+        "evidence": "Education link found at https://learning.ashg.org/catalog?page=62&widget_products_id=23109 and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  },
+  {
+    "proposal_id": "discovery-0d40c6cf11a46d7d",
+    "record_id": "new-the-intelligent-genome-powered-by-ai-0d40c6cf",
+    "checked_at": "2026-11-30T15:39:50.336Z",
+    "source_url": "https://learning.ashg.org/products/the-intelligent-genome-powered-by-ai",
+    "source_kind": "official-listing",
+    "changes": [
+      {
+        "field": "content.title_original",
+        "old_value": null,
+        "proposed_value": "The Intelligent Genome: Powered by AI",
+        "evidence": "Title verified on the official American Society of Human Genetics (ASHG) page.",
+        "confidence": "medium",
+        "review_required": true
+      },
+      {
+        "field": "sources.official_url",
+        "old_value": null,
+        "proposed_value": "https://learning.ashg.org/products/the-intelligent-genome-powered-by-ai",
+        "evidence": "Education link found at https://learning.ashg.org/catalog?page=62&widget_products_id=23109 and verified on its official page.",
+        "confidence": "medium",
+        "review_required": true
+      }
+    ]
+  }
+]
