@@ -1,0 +1,66 @@
+# Catalogue monitor report
+
+- Run time: 2026-12-07T15:38:13.346Z
+- Mode: morning
+- Official sources checked: 99
+- Successful checks: 69
+- Failed checks: 30
+- Raw links passing listing-page extraction: 278
+- New links after URL, title and provider deduplication: 70
+- Candidates verified on their official detail page: 23
+- Candidates rejected by page-level checks: 23
+- Duplicate links or records suppressed: 237
+- Unchanged previously seen candidates suppressed: 3
+- Candidate detail-page fetch failures: 1
+- Candidates queued for a later validation batch: 20
+- Sources deferred by failure backoff: 6
+- Volatile content-hash-only changes suppressed: 0
+- Detected source changes or verified new candidates: 15
+- Review proposals: 15
+- Pull-request safety gate: open
+- Source conflicts: 0
+- Tests required before pull request: validation, translations, unit, crawler fixtures, build, browser and accessibility
+
+## Warnings
+
+- Ahmedabad workshop organizers (listed by EBMG): fetch failed; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/events/how-to-build-a-biobank-learning-by-doing/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/events/how-to-operate-a-biobank-advanced/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/services/bbmriqm-consultation-hours/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/services/bbmriqm-iso-20387-2018/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/services/bbmriqm-pre-examination-processes/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/services/e-learning/; no candidate created.
+- BBMRI-ERIC: HTTP 404 for https://www.bbmri-eric.eu/webinars-archive/; no candidate created.
+- CEUB / ESHG course programme: fetch failed; no candidate created.
+- CEUB / ESHG course programme: fetch failed; no candidate created.
+- ESHG course programme / Portuguese organizers: fetch failed; no candidate created.
+- European Board of Medical Genetics (EBMG): fetch failed; no candidate created.
+- European Board of Medical Genetics (EBMG): fetch failed; no candidate created.
+- European Cytogeneticists Association (ECA): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- European Society of Human Genetics (ESHG): fetch failed; no candidate created.
+- Foundation for Rare Diseases / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/from-dna-to-cure-gene-and-gene-modified-cell-therapies-for-rare-diseases; no candidate created.
+- Gen-Equip / primary-care genetics education: fetch failed; no candidate created.
+- Institut Pasteur / FUN-MOOC (listed by BBMRI-ERIC): HTTP 404 for https://www.bbmri-eric.eu/services/e-learning/; no candidate created.
+- Provider linked from EBMG ErCLG examples page: fetch failed; no candidate created.
+- St George’s, University of London / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/the-genomics-era; no candidate created.
+- University of Exeter / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/community-genetics; no candidate created.
+- University of Glasgow / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/genes-and-health-how-dna-influences-disease; no candidate created.
+- University of Glasgow / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/harnessing-the-power-of-genomics-in-medicine; no candidate created.
+- Wellcome Connecting Science / FutureLearn: HTTP 403 for https://www.futurelearn.com/courses/interpreting-genomic-variation-overcoming-challenges-in-diverse-populations; no candidate created.
+- Skipped link mining on 45 individual course or archive pages.
+- Queued 20 deduplicated links beyond this run's 50-page validation batch.
+- Consolidated 8 overlapping verified pages into canonical review candidates.
+- Candidate filter: 12 rejected for announcement or supporting page rather than a course page.
+- Candidate filter: 7 rejected for no rare-disease or clinical-genetics relevance.
+- Candidate filter: 3 rejected for provider homepage rather than a course page.
+- Candidate filter: 3 rejected for no course or learning evidence.
+- Candidate filter: 2 rejected for navigation, quiz or download URL.
+- Candidate filter: 2 rejected for login or missing page.
+- Candidate filter: 1 rejected for archive or collection page rather than a course page.
+- NHS England Genomics Education Programme: candidate verification HTTP 404 for http://www.genomicseducation.hee.nhs.uk/rare-disease-education-hub/rare-disease-timeline.
